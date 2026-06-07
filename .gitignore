@@ -1,0 +1,9 @@
+# Ignore everything by default.
+*
+
+# Keep directories traversable so Markdown files can be tracked anywhere.
+!*/
+
+# Track study notes and this ignore policy.
+!*.md
+!.gitignore
